@@ -1,0 +1,1 @@
+This Wiki provides a summary of the Thumprint paper by Harrison et al. and an overview of our system KnockGesture, based on it. There, you will also find a demovideo :)
