@@ -2,7 +2,7 @@ Vanessa
 # Thumprint
 
 ## Summary
-We were inspired by the paper „Thumprint: Socially-Inclusive Local Group Authentication Through Shared Secret Knocks“, which was published in 2017 by Das et al. 
+We were inspired by the paper „Thumprint: Socially-Inclusive Local Group Authentication Through Shared Secret Knocks“, which was published in 2017 by Das et al (www.chrisharrison.net/index.php/Research/Thumprint). 
 
 The authors developed an authentication system for local groups with relaxed security needs, such as families or student groups. The system should allow the assignment of different rights to group members. Furthermore, access should be easy to add and revoke. These requirements are not fulfilled by conventional security means like shared passwords, as all members have the same rights. Every time someone leaves the group, the password needs to be changed, causing great inconvenience.
 
@@ -11,3 +11,4 @@ When a user enters a knock, this unlabeled attempt is compared to the existing t
 
 To evaluate the feasibility and security, the authors conducted two user studies, consisting of 15 participants each. The results show that group members can be distinguished from one another. Furthermore, it was confirmed that users enter knocks consistently over time. Regarding the security, Thumprint is mostly protected against casual adversaries. When the threshold is set between 0.45 and 0.5, group members are correctly identified as such 85 to 95% of the time, while adversaries are only successful between 13 and 19%.  The authors conclude that Thumprint satisfies the security needs of their target group.
 ## Criticism
+Our largest concern was the security of the proposed system. As a lightweight authentication method the protection against adversaries might be sufficient, but for other use cases (i.e. the unlocking of a phone with sensitive personal data) higher security measures are needed. Furthermore, the use of a token seemed impractical in everday life. Firstly, sharp objects like pens or coins can potentially damage the screen. Secondly, bimanual interaction is required as the phone must be held in one hand and the knock is entered with the other. 
