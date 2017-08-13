@@ -20,7 +20,18 @@ Afterwards, we compare the resulting pattern to every stored pattern and the one
 
 ### Similarity Function
  
-TODO wenn wir eine finale haben
+The similarity function used by Knockgesture has three major components. One is the weighted hammingweight of the XOR of the input and the compared pattern. The second is a parameter, that punishes knocks with pauses in between them. With this parameter we can solve the later on described problem of doubleknocks to a satisfying degree. The third parameter is the hammingweight of the pattern, which punishes patterns that have a lot of knocks, which would otherwise be benefited by the second component, because they tend to have consecutive knocks without pauses in between them. The lower the score a combination of pattern and input receive from this function, the more similar the are.
+
+A simplified version of this function canbe found below, wher sig(x) is the punishing function described for the second parameter.
+
+`k = 2 * hammingweight(xor)`
+
+`p = abs(sig(pattern) - sig(input))`
+
+`h = 0.75 * hammingweight of pattern`
+
+`return k * p + h`
+
 
 During the implementation, we could observe, that our knock detection worked better if we did not use a FFT on the data, but searched for peaks in each subarray of the raw magnitude data.
 
