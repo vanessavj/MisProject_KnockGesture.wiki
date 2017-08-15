@@ -43,7 +43,7 @@ Credits:
 + http://www.flaticon.com/authors/yannick
 + http://www.freepik.com
 
-Here [video](https://drive.google.com/file/d/0ByXCw_InIoMNa2JwOWk2REgwTWs/view) you can watch a short demo of the running app.
+[Here](https://drive.google.com/file/d/0ByXCw_InIoMNa2JwOWk2REgwTWs/view) you can watch a short demo of the running app.
 
 ## Encountered Problems
 
