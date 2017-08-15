@@ -43,6 +43,7 @@ Credits:
 + http://www.flaticon.com/authors/yannick
 + http://www.freepik.com
 
+Here [video](https://drive.google.com/file/d/0ByXCw_InIoMNa2JwOWk2REgwTWs/view) you can watch a short demo of the running app.
 
 ## Encountered Problems
 
@@ -50,7 +51,7 @@ One of the main problem that we also tried to solve in the above similarity func
 
 Another problem of KnockGesture is its high energy consumption. Since the accelerometer always has to run, it drains the battery quite fast. One possible solution might be to only listen for knock gestures under certain condition, like when the user has pulled down the drop-down menu that most android smartphones have.
 
-Worth mentioning is also, that the user has to get used to this kind of gesture control. On one hand, the patterns can be better recognized, if the user taps on a certain region of the smartphones' back and on the other hand, the user should not tap too hard because he might knock the smartphone out of his hand.
+Also worth mentioning is, that the user has to get used to this kind of gesture control. On one hand, the patterns can be better recognized, if the user taps on a certain region of the smartphones' back and on the other hand, the user should not tap too hard because he might knock the smartphone out of his hand.
 
 ## Future Work
 
