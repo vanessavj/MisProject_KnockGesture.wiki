@@ -51,6 +51,8 @@ One of the main problem that we also tried to solve in the above similarity func
 
 Another problem of KnockGesture is its high energy consumption. Since the accelerometer always has to run, it drains the battery quite fast. One possible solution might be to only listen for knock gestures under certain condition, like when the user has pulled down the drop-down menu that most android smartphones have.
 
+To support different devices, *KnockGesture* had to deal with different accelerometers, who have different update rates. Thus, different acceletometers recorded a different amount of samples during 3 seconds, when using DELAY_FASTEST. To solve this problem, we decided to lock the app the first three seconds after it was startet, to meassure how many samples the device will provide. A safety margin is added to that number, since the number of samples recorded by the same accelerometer might vary a little bit.
+
 Also worth mentioning is, that the user has to get used to this kind of gesture control. On one hand, the patterns can be better recognized, if the user taps on a certain region of the smartphones' back and on the other hand, the user should not tap too hard because he might knock the smartphone out of his hand.
 
 ## Future Work
