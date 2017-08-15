@@ -24,13 +24,12 @@ The similarity function used by Knockgesture has three major components. One is 
 
 A simplified version of this function canbe found below, wher sig(x) is the punishing function described for the second parameter.
 
-`k = 2 * hammingweight(xor)`
-
-`p = abs(sig(pattern) - sig(input))`
-
-`h = 0.75 * hammingweight of pattern`
-
-`return k * p + h`
+```
+k = 2 * hammingweight(xor)
+p = abs(sig(pattern) - sig(input))
+h = 0.75 * hammingweight of pattern
+return k * p + h
+```
 
 
 During the implementation, we could observe, that our knock detection worked better if we did not use a FFT on the data, but searched for peaks in each subarray of the raw magnitude data.
